@@ -412,6 +412,24 @@ img{display:block;max-width:100%}
 .ffs-hero .t2{font-size:10cqw;white-space:nowrap}.brand .wm b{font-size:20px}.ffs-lock .txt b{font-size:8cqw}
 
 .forum-inclusion{background:#0d1b2b;border-block:1px solid #244155;color:#e6ebf3}.forum-inclusion p{margin:0;padding:22px 0 22px 20px;border-left:3px solid #00cfe5;font-size:16px;line-height:1.9}.forum-inclusion strong{color:#78d7f5;font-weight:700}@media(max-width:640px){.forum-inclusion p{padding:16px 0 16px 14px;font-size:14px;line-height:1.85}.inclusion-break{display:none}}
+
+/* Forum sustainability summary */
+body .forum-summary{background:#f8f9f7!important;color:#102032;padding-block:64px}
+.forum-summary .summary-label{color:#008c70;font-weight:700;letter-spacing:.13em;margin:0 0 14px;font-size:15px}
+.forum-summary h2{color:#102032;font-size:clamp(25px,3vw,38px);line-height:1.5;margin:0 0 30px}
+.summary-intro{display:grid;grid-template-columns:300px 1fr;gap:32px;align-items:center}
+.standard-badge{background:#078d6c;color:white;padding:28px;display:grid;gap:24px}
+.standard-badge b{font:700 32px/1.15 var(--mono)}.standard-badge b span{display:block;font-size:19px}.standard-badge strong{font-size:25px}
+.summary-intro p,.summary-points p,.summary-outcomes p{color:#405064;font-size:16px;line-height:1.9;margin:0}
+.summary-tags{list-style:none;padding:0;margin:18px 0 0;display:flex;flex-wrap:wrap;gap:8px}.summary-tags li{border:1px solid #79bba6;background:#e3f3ec;color:#006b62;padding:6px 12px;font-size:14px;font-weight:700}
+.summary-points{display:grid;grid-template-columns:repeat(3,1fr);border-top:3px solid #078d6c;margin-top:30px}
+.summary-points article{padding:24px;border-right:1px solid #cdd4db}.summary-points article:first-child{padding-left:0}.summary-points article:last-child{border:0}
+.forum-summary h3{font-size:21px;line-height:1.6;margin:0 0 14px;color:#102032}
+.summary-message{border-block:1px solid #cdd4db;color:#008c70;text-align:center;font-size:clamp(20px,2.1vw,28px);font-weight:700;line-height:1.8;padding:24px 0;margin:28px 0}
+.summary-effects{padding-top:12px}.summary-effects .summary-label{color:#006bc0}.summary-effects h2{font-size:clamp(24px,2.5vw,32px)}
+.summary-outcomes{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.summary-outcomes article{padding:22px;border:1px solid #cdd4db;background:#fff}
+.summary-closing{background:#0e1b2b;color:#e6ebf3;padding:30px;margin-top:30px;border-top:4px solid #008c70}.summary-closing h3{color:white;font-size:clamp(21px,2.5vw,29px)}.summary-closing p{color:#c5cfdb;margin:0;font-size:16px}
+@media(max-width:700px){body .forum-summary{padding-block:32px}.forum-summary h2{margin-bottom:20px}.summary-intro{grid-template-columns:1fr;gap:18px}.standard-badge{display:flex;justify-content:space-between;align-items:center;gap:14px;padding:20px}.standard-badge b{font-size:25px}.standard-badge strong{font-size:20px}.summary-points,.summary-outcomes{grid-template-columns:1fr}.summary-points article,.summary-points article:first-child{padding:18px 0;border-right:0;border-bottom:1px solid #cdd4db}.forum-summary h3{font-size:20px;margin-bottom:8px}.summary-points h3 br{display:none}.summary-message{padding-block:18px;margin-block:20px}.summary-outcomes article{padding:18px}.summary-closing{padding:20px;margin-top:22px}}
 </style>
 <style>/* ffs-hero.css */
 /* Fiber Fusion Time Attack — 01 Web Hero (from supplied component) */
@@ -889,7 +907,7 @@ body.skm-lock{overflow:hidden}
     </a>
     <nav class="nav">
       <a href="#skills"><i>01</i>4職種の実演</a>
-      <a href="#program"><i>02</i>プログラム</a>
+      <a href="#program"><i>02</i>プログラム</a><a href="#sustainability">国際規格</a>
       <a href="#lab"><i>03</i>FIBER TIME ATTACK</a>
 
     </nav>
@@ -1018,19 +1036,28 @@ body.skm-lock{overflow:hidden}
 </section>
 
 <!-- ============ ISO ============ -->
-<section class="sec iso-sec" data-screen-label="05 ISO">
-  <div class="wrap iso rv">
-    <div class="code"><small>INT'L STANDARD</small><span>ISO/IEC</span><span>14763-5</span></div>
-    <div class="iso-hd">
-      <h2>将来の増設まで考えて、今日の配線をつくる。</h2>
-      <dl class="iso-name"><dt>ISO/IEC 14763-5:2025</dt><dd lang="en">Information technology — Implementation and operation of customer premises cabling<br><b>Part 5: Sustainability</b></dd></dl>
-    </div>
-    <div>
-      <p>配線を見分けられるラベルや接続記録は、次の点検や増設を支えます。ISO/IEC 14763-5 の展示では、設計・施工・運用を通じて配線システムの持続可能性を高める考え方を紹介します。</p>
-      <div class="cycle"><div><small>01</small>設計</div><div><small>02</small>施工</div><div><small>03</small>運用</div></div>
-    </div>
-  </div>
-</section>
+<section class="sec iso-sec forum-summary" id="sustainability" data-screen-label="05 国際規格">
+<div class="wrap">
+<p class="summary-label">国際規格の紹介</p>
+<h2>持続可能なICTネットワークインフラに向けて</h2>
+<div class="summary-intro">
+<div class="standard-badge"><b>ISO/IEC<br>14763-5<span>:2025</span></b><strong>Sustainability</strong></div>
+<div><p>配線システムの持続可能性を高めるための要求事項・推奨事項を定めた国際規格です。配線設計、部材の選定・包装・輸送、施工・運用・保守、廃棄物管理に加え、設計者・施工者・利用者に必要な技能を扱います。</p>
+<ul class="summary-tags"><li>配線設計</li><li>部材の選定・包装・輸送</li><li>施工・運用・保守</li><li>廃棄物管理</li><li>設計者・施工者・利用者の技能</li></ul></div></div>
+<div class="summary-points">
+<article><h3>将来の変化に<br>対応する配線</h3><p>長期利用だけでなく、通信需要の増大や技術進化に応じた増設・更新を考慮する。</p></article>
+<article><h3>資源と設備を有効に使う<br>施工・運用</h3><p>適切な材料使用、施工品質の確保、保守の容易さ、再利用や廃棄物削減を取り上げる。</p></article>
+<article><h3>持続可能性を<br>実践する人材</h3><p>環境負荷、経済性、安全性などを考慮し、設計・施工・運用の各場面で適切に判断する技能に光を当てる。</p></article>
+</div>
+<p class="summary-message">長く使うだけでなく、<br>変化に対応しながら使い続けられるICTネットワークインフラへ。</p>
+<div class="summary-effects"><p class="summary-label">期待される効果</p><h2>技能の価値を、産業と人材育成へつなぐ</h2>
+<div class="summary-outcomes">
+<article><h3>施工技能の価値を可視化する</h3><p>光ファイバの接続・収納・管理・検証を実演し、ICTネットワークインフラの品質を、どのような作業と判断によって確保するのかを伝える。</p></article>
+<article><h3>関連分野とのつながりを示す</h3><p>エネルギー、セキュリティ、無人航空機の各分野との接点を通じて、ICTネットワークインフラの役割と、それを担う技能の広がりを示す。</p></article>
+<article><h3>国際規格と人材育成を結び付ける</h3><p>技能五輪の実演とサステナビリティ規格の紹介を通じて、品質・信頼性・持続可能性を支える人材の育成と技能継承への関心を高める。</p></article>
+</div></div>
+<div class="summary-closing"><h3>ICTネットワークインフラを、<br>確かにつくり、変化に対応させ、持続させる。</h3><p>その基盤となる技能と人材の価値を、技能五輪の実演と国際規格紹介から発信する。</p></div>
+</div></section>
 <div class="wrap"><div class="fiberline arc"></div></div>
 
 <!-- ============ ORGANIZERS / SUPPORTERS ============ -->
