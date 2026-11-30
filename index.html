@@ -1075,7 +1075,7 @@ body.skm-lock{overflow:hidden}
         <div class="tier t3"><div class="lg "><img src="https://forum.b2every1.org/assets/logos/exeo.png" alt="エクシオグループ株式会社"></div><div class="lg "><img src="https://forum.b2every1.org/assets/logos/hokuriku.png" alt="北陸電工"></div><div class="lg "><img src="https://forum.b2every1.org/assets/logos/kandenko.png" alt="株式会社関電工"></div><div class="lg "><img src="https://forum.b2every1.org/assets/logos/kinden.png" alt="株式会社きんでん"></div><div class="lg "><img src="https://forum.b2every1.org/assets/logos/miraitone.png" alt="株式会社ミライト・ワン"></div></div>
       </div>
       <div class="ptr-col">
-        <p class="role">SUPPORTED BY / 後援<span class="pend">予定・申請中</span></p>
+        <p class="role">SUPPORTED BY / 後援</p>
         <ul class="ptr-list">
           <li>厚生労働省</li><li>中央職業能力開発協会</li>
           <li>一般社団法人 情報通信エンジニアリング協会</li><li>全日本電気工事工業組合連合会</li>
@@ -1116,11 +1116,11 @@ window.MEDAL_IMG={"gold":"data:image/webp;base64,UklGRo4IAABXRUJQVlA4WAoAAAAgAAA
 /* 4職種データ（出典：職種紹介.docx ／ 各職種 A0 ポスター） */
 window.SKILLS = [
   {
-    key:'ict', no:'02', en:'ICT Network Infrastructure', ja:'ICTネットワーク・インフラ施工',
+    key:'ict', no:'02', en:'ICT Network Infrastructure', ja:'ICTネットワーク施工',
     lead:['AIを支える通信網は、','こうして築かれる。'], sub:'光をつなぐ精度。通信を守る技。',
     tagline:'AIも、クラウドも。その基盤をつくる。', motto:'速く、正確に、美しく。',
     verbs:[['配線する','光ファイバー・LAN'],['つなぐ','融着接続・機器接続'],['設定する','Wi-Fi・スマートホーム'],['確かめる','測定・障害復旧']],
-    body:['生成AIも、動画配信も、キャッシュレス決済も、データセンタを行き交う膨大なデータに支えられている。そのデータを運ぶ通信網を設計し、築き、守る仕事がICTネットワーク・インフラ施工である。'],
+    body:['生成AIも、動画配信も、キャッシュレス決済も、データセンタを行き交う膨大なデータに支えられている。そのデータを運ぶ通信網を設計し、築き、守る仕事がICTネットワーク施工である。'],
     points:[
       ['光の通り道を築く。','髪の毛ほどに細い光ファイバを次々と融着する。速さと精度を両立させる選手の手さばきが見どころだ。'],
       ['配線をマネジメントする。','データセンタの保守や将来の増設を見越してケーブルを配置する。'],
@@ -1314,7 +1314,7 @@ const NAME={opt:'パネル光成端',closure:'ラック–クロージャ光成�
 const slotData=(time,icon,detail)=>[time,icon,detail];
 const makeDays=(am,pm,lastPm=pm)=>[[am,pm],[am,pm],[am,lastPm]];
 const ROWS=[
- {c:'ict',en:'ICT Network Infrastructure',ja:'ICTネットワーク施工',img:'https://forum.b2every1.org/assets/skills/ict_0.webp',pos:'50% 40%',d:'通信ラック間のパネル光成端、クロージャ光成端、シングルファイバのスピードチャレンジを実演します。',by:'株式会社きんでん',person:'床枝 航太',medal:'金メダル',cells:makeDays([slotData('10:00–11:00','opt','ラック間 パネル光成端（リボンファイバ）')],[slotData('13:00–14:00','closure','ラック–クロージャ光成端'),slotData('15:00–16:00','single','シングルファイバ スピードチャレンジ')])},
+ {c:'ict',en:'ICT Network Infrastructure',ja:'ICTネットワーク施工',img:'https://forum.b2every1.org/assets/skills/ict_0.webp',pos:'50% 40%',d:'通信ラック間のパネル光成端、クロージャ光成端、シングルファイバのスピードチャレンジを実演します。',by:'株式会社きんでん',person:'床枝 航太',medal:'金メダル',cells:makeDays([slotData('10:00–11:00','opt','ラック間 パネル光成端（リボンファイバ）')],[slotData('13:00–14:00','closure','ラック–クロージャ光成端'),slotData('15:00–16:00','single','シングルファイバ スピードチャレンジ')],[slotData('13:00–14:00','closure','ラック–クロージャ光成端')])},
  {c:'sec',en:'Intelligent Security Technology',ja:'インテリジェントセキュリティ技術',img:'https://forum.b2every1.org/assets/skills/sec_0.webp',pos:'62% 40%',d:'テンションフェンス、赤外線ビーム、ナンバープレート読み取りカメラの施工・設定を実演します。',by:'株式会社関電工',person:'猪腰 哲平',medal:'銀メダル',cells:makeDays([slotData('11:00–12:00','alarm','テンションフェンス施工')],[slotData('14:00–15:00','security','赤外線ビーム施工／各種設定'),slotData('16:00–17:00','security','ナンバープレート読み取りカメラ施工／各種設定')],[slotData('14:00–15:00','security','ナンバープレート読み取りカメラ施工／各種設定')])},
  {c:'ren',en:'Renewable Energy',ja:'再生可能エネルギー',img:'https://forum.b2every1.org/assets/skills/ren_0.webp',pos:'50% 35%',d:'太陽光パネル、小型風車と変換器の設置・配線を実演します。',by:'株式会社きんでん',person:'川上 友椰',medal:'金メダル',cells:makeDays([slotData('10:00–11:00','solar','太陽光パネルの設置')],[slotData('13:00–14:00','wind','小型風車と変換器の設置・配線'),slotData('15:00–16:00','solar','太陽光パネルの設置')],[slotData('13:00–14:00','wind','小型風車と変換器の設置・配線')])},
  {c:'uas',en:'Unmanned Aerial Systems',ja:'無人航空機システム',img:'https://forum.b2every1.org/assets/skills/uas_0.webp',pos:'60% 40%',d:'ドローン遠隔運用デモ（自動航行・ライブ映像）と操縦シミュレーター体験を行います。',by:'株式会社ミライト・ワン',person:'長尾 陸',medal:'敢闘賞',cells:makeDays([slotData('11:00–12:00','drone','ドローン遠隔運用デモ（自動航行・ライブ映像）')],[slotData('14:00–15:00','drone','ドローン遠隔運用デモ（自動航行・ライブ映像）'),slotData('16:00–17:00','flight','操縦シミュレーター体験')],[slotData('14:00–15:00','drone','ドローン遠隔運用デモ（自動航行・ライブ映像）')])},
@@ -1360,7 +1360,7 @@ setMotion();
 /* ---------- HUD photo cycler (legacy, only if present) ---------- */
 if(document.getElementById('hud')){
 const hud=document.getElementById('hud'), imgs=[...hud.querySelectorAll('.ph img')], ticks=[...document.querySelectorAll('#ticks i')];
-const caps=[['02','ICTネットワーク・インフラ施工'],['03','インテリジェントセキュリティ技術'],['62','再生可能エネルギー'],['64','無人航空機システム']];
+const caps=[['02','ICTネットワーク施工'],['03','インテリジェントセキュリティ技術'],['62','再生可能エネルギー'],['64','無人航空機システム']];
 let hi=0, htimer;
 function show(n){
   imgs.forEach((im,i)=>im.classList.toggle('on',i===n));
