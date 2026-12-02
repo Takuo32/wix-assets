@@ -893,11 +893,22 @@ body.skm-lock{overflow:hidden}
 /* Longer event name: retain the existing responsive lockup. */
 .ffs-hero .t2{font-size:10cqw;white-space:nowrap}.brand .wm b{font-size:20px}.ffs-lock .txt b{font-size:8cqw}
 </style>
+<style>
+.npo-return-bar{background:#07111e;border-bottom:1px solid rgba(255,255,255,.15)}
+.npo-return-bar .wrap{display:flex;justify-content:flex-end}
+.npo-return{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 14px;color:#fff;font-size:13px;font-weight:700;text-decoration:none;line-height:1.4;border:1px solid rgba(0,210,225,.55);border-radius:4px;box-sizing:border-box}
+.npo-return-bar .npo-return{border-top:0;border-bottom:0;border-radius:0}
+.npo-return:hover{background:#123b49;color:#fff}
+.npo-return:focus-visible{outline:3px solid #00d4e8;outline-offset:2px}
+.ftr .bot{flex-wrap:wrap;gap:12px}
+@media(max-width:600px){.npo-return-bar .wrap{padding-top:0;padding-bottom:0}.npo-return{font-size:12px;min-height:44px}}
+</style>
 </head>
 <body>
 
 <!-- ============ HEADER ============ -->
 <header class="hdr">
+  <div class="npo-return-bar"><div class="wrap"><a class="npo-return" href="https://www.b2every1.org/" aria-label="高度情報通信推進協議会（NPOサイト）のトップページへ戻る"><span aria-hidden="true">←</span> NPOサイトへ戻る</a></div></div>
   <div class="wrap bar">
     <a class="brand" href="#top" aria-label="Fiber Fusion Time Attack トップへ">
       <span class="hmark"><i class="b l"></i><i class="b r"></i><i class="ring"></i><i class="ring2"></i><i class="core"></i></span>
@@ -1097,7 +1108,7 @@ body.skm-lock{overflow:hidden}
       </div>
       <div class="meta"><b>ICT Network Infrastructure Forum 2026</b><br>主催　特定非営利活動法人 高度情報通信推進協議会<br>2026.12.2 — 12.4 · TOKYO BIG SIGHT WEST HALL</div>
     </div>
-    <div class="bot"><span>© 2026 ICPC</span><a href="#top" style="text-decoration:none">BACK TO TOP ↑</a></div>
+    <div class="bot"><span>© 2026 ICPC</span><a class="npo-return" href="https://www.b2every1.org/" aria-label="高度情報通信推進協議会（NPOサイト）のトップページへ戻る"><span aria-hidden="true">←</span> NPOサイトへ戻る</a><a href="#top" style="text-decoration:none">BACK TO TOP ↑</a></div>
   </div>
 </footer>
 
